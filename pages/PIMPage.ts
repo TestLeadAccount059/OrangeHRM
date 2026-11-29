@@ -26,7 +26,7 @@ private by_pim_addemp:string = "xpath=//li[text()='PIM : Add Employee']";
   private by_employeeName:string = "xpath=//a[contains(text(),'Hanu')]";
 
 //method
-getPim():string
+getPim_test():string
 {
     return this.by_pim;//"xpath=//li[@id='pim']"
 }
