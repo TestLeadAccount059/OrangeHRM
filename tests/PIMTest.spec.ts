@@ -22,7 +22,7 @@ test("AddEmp then Verify",async()=>
   await AssertUtils.assertTrue(await Commonutils.getElementtext(LoginPage_ref.getWelcomepage()),"Welcome selenium");
   
 //move hoveing on the pim module.
-await Commonutils.moveToElement(pimPage_ref.getPim());
+await Commonutils.moveToElement(pimPage_ref.getPim_method());
 
 
 //click on the addEmploye in pim module.
