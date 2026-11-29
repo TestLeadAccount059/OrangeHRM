@@ -1,0 +1,9 @@
+{
+
+    "browser":"chrome",
+    "url":"http://127.0.0.1/orangehrm-2.5.0.2/login.php",
+    "username":"selenium",
+    "password":"selenium",
+    "firstname":"Bindu",
+    "lastname":"MSou"
+}
